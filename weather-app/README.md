@@ -1,16 +1,90 @@
-# React + Vite
+🌤️ Weather Now – Weather Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive weather dashboard built using React.js and WeatherAPI that allows users to search for any city and view its current weather conditions.
 
-Currently, two official plugins are available:
+✨ Features
+🔍 Search weather by city name.
+🌡️ Display current temperature in Celsius.
+☀️ Show weather conditions and weather icons.
+💧 Display humidity and precipitation.
+🌬️ Show wind speed.
+🌡️ Display feels-like temperature.
+⚡ Fetch real-time weather data using WeatherAPI.
+📱 Responsive user interface.
+🛠️ Technologies Used
+React.js
+JavaScript
+CSS3
+CSS Modules
+WeatherAPI
+Vite
+📂 Project Structure
+text
+src/
+├── components/
+│   ├── SearchBar.jsx
+│   ├── SearchBar.module.css
+│   ├── CurrentWeather.jsx
+│   ├── CurrentWeather.module.css
+│   ├── WeatherDetails.jsx
+│   ├── WeatherDetails.module.css
+│   └── WeatherAPI.jsx
+│
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+.env
+.gitignore
+package.json
 
-## React Compiler
+🚀 Getting Started
+1. Clone the repository
+bash
+git clone https://github.com/mridulgupta13/weather-app.git
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+2. Navigate to the project directory
+bash
+cd weather-app
 
-## Expanding the ESLint configuration
+3. Install dependencies
+bash
+npm install
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+4. Configure API Key
+
+Create a .env file in the project root:
+
+env
+VITE_WEATHER_API_KEY=your_api_key_here
+
+
+Get your API key from WeatherAPI.
+
+5. Start the development server
+bash
+npm run dev
+
+
+Open the local URL provided by Vite in your browser.
+
+📡 API Used
+
+This project uses WeatherAPI to retrieve current weather information.
+
+📚 What I Learned
+Building reusable React components.
+Managing state with useState.
+Passing data between components using props.
+Handling API requests using async/await and fetch().
+Handling errors using try/catch.
+Using environment variables in Vite.
+Styling components using CSS Modules.
+👨‍💻 Author
+
+Mridul Gupta
+
+GitHub: @mridulgupta13
+
+⭐ If you like this project, consider giving it a star!
